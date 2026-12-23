@@ -1,15 +1,11 @@
 # giapiipponen.com
 
-Personal website of Gia Piipponen. Plain HTML, no build step, no cookies, no tracking, no external fonts.
+Personal website of Gia Piipponen, Salesforce CPQ and Revenue Cloud specialist.
 
-## Files
-- index.html: the whole website
-- photo.jpg: About photo
-- Gianetta-Piipponen-CV.pdf: the CV behind the "CV" button
-- font-*.woff2 and fonts-license.txt: fonts, served from this site
-- favicon.svg: browser tab icon
-- CNAME: connects the site to giapiipponen.com (do not delete)
-- robots.txt, sitemap.xml: help search engines find the site
+Live site: https://giapiipponen.com
 
-## Update the CV
-Add file > Upload files, drop in a new Gianetta-Piipponen-CV.pdf with exactly the same name, then Commit changes.
+Built as a lightweight static site and hosted on GitHub Pages. It loads no external fonts, cookies or tracking scripts.
+
+## License
+Content, photo and CV © Gianetta Piipponen. All rights reserved.
+Fonts are used under the SIL Open Font License (see fonts-license.txt).
